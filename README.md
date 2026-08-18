@@ -10,3 +10,5 @@ Static website for RecovX: Photo & X Recovery.
 - `app-ads.txt` - Google authorized seller declaration
 
 Open `index.html` directly in a browser or deploy the folder to any static host.
+
+marsgame.top
