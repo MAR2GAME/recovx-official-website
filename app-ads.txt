@@ -300,6 +300,7 @@ sovrn.com,500520,RESELLER,fafdf38b16bf6b2b
 ssp.zetaglobal.net,815,RESELLER
 start.io,162328800,RESELLER
 targetspot.com,297,RESELLER,feb28ed826dcf532
+taurusx.com,70090,RESELLER
 taurusx.com,80609,RESELLER
 taurusx.com,80614,RESELLER
 thebrave.io,1234632,RESELLER,c25b2154543746ac
